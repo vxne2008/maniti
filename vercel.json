@@ -1,0 +1,30 @@
+{
+  "functions": {
+    "api/index.php": {
+      "runtime": "vercel-php@0.6.0"
+    }
+  },
+  "routes": [
+    { "src": "/", "dest": "/api/index.php" },
+    { "src": "/main_login.php", "dest": "/api/login.php" },
+    { "src": "/registration.php", "dest": "/api/register.php" },
+    { "src": "/student_portal.php", "dest": "/api/student_portal.php" },
+    { "src": "/guidance_portal.php", "dest": "/api/guidance_portal.php" },
+    { "src": "/ict_stallman_adviser_portal.php", "dest": "/api/ict_stallman_adviser_portal.php" },
+    { "src": "/ict_zuckerberg_adviser_portal.php", "dest": "/api/ict_zuckerberg_adviser_portal.php" },
+    { "src": "/humss_voltaire_adviser_portal.php", "dest": "/api/humss_voltaire_adviser_portal.php" },
+    { "src": "/abm_maslow_adviser_portal.php", "dest": "/api/abm_maslow_adviser_portal.php" },
+    { "src": "/guidance_information_stallman.php", "dest": "/api/guidance_information_stallman.php" },
+    { "src": "/guidance_information_zuckerberg.php", "dest": "/api/guidance_information_zuckerberg.php" },
+    { "src": "/guidance_information_voltaire.php", "dest": "/api/guidance_information_voltaire.php" },
+    { "src": "/guidance_information_maslow.php", "dest": "/api/guidance_information_maslow.php" },
+    { "src": "/(.*\\.php)$", "dest": "/api/$1" },
+    { "src": "/(.*)", "dest": "/$1" }
+  ],
+  "env": {
+    "DB_HOST": "@db_host",
+    "DB_USER": "@db_user",
+    "DB_PASS": "@db_pass",
+    "DB_NAME": "@db_name"
+  }
+}
